@@ -1,0 +1,20 @@
+version: "3.8"
+
+services:
+  java-app:
+    build: ./Projects
+    container_name: my-java-app
+    ports:
+      - "3001:3001"
+
+  python-app:
+    build: ./project-py
+    container_name: app.py
+    ports:
+      - "3002:3002"
+
+  node-app:
+    build: ./project-node
+    container_name: node-app
+    ports:
+      - "3003:3003"
